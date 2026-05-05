@@ -1,0 +1,49 @@
+{
+    "date": "TODAY",
+    "output_dir": "/home/vidit/opra_raw_data/",
+    "source_id": 559,
+    "data_recording": {
+        "underlying_ticker_list": [
+            "QQQ",
+            "SPY",
+            "SPX",
+            "SPXW",
+            "AAPL",
+            "MSFT",
+            "NVDA",
+            "AMZN",
+            "META",
+            "GOOGL",
+            "TSLA",
+            "COST",
+            "NFLX",
+            "AMD"
+        ],
+        "num_days": 7,
+        "file_writer_thread_core": 5,
+        "queue_size": 20000000
+    },
+    "userid": "TRADEOPRA",
+    "password": "Trade0pra",
+    "primary_conn_list": [
+        {
+            "ip": "199.217.9.18",
+            "port": "7022"
+        }
+    ],
+    "backup_conn_list": [
+        {
+            "ip": "199.217.9.20",
+            "port": "7022"
+        }
+    ],
+    "max_user_threads": 10,
+    "max_csp_threads": 10,
+    "csp_recv_queue_size_MB": 64,
+    "file_parser": {
+        "input_dir": "/mnt/INTERNAL_DATA2/us/opra_compressed_data",
+        "output_dir": "",
+        "num_cores": 15,
+        "cores_list": []
+    }
+}
